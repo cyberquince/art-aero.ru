@@ -11,7 +11,7 @@ body {
 
 
 .content{
-  background: url('/img/bg-comp.png') no-repeat 50% 50% / cover;
+  background: url('/img/bg-comp.jpg') no-repeat 0% 0% / cover;
   background-attachment: fixed;
   height: 100%;
   display: flex;
@@ -104,7 +104,8 @@ body {
   text-align: center;
   font-variant: all-small-caps;
   color: rgba(190, 145, 105, 1);
-  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5), 0.1px 0.1px 1px rgb(87, 67, 49);
+  font-weight: 500;
 }
 
 .socials{

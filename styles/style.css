@@ -1,0 +1,149 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background: #030303;
+  min-height: 100dvh;
+  user-select: none;
+  height: 100dvh;
+}
+
+
+.content{
+  background: url('/img/bg-comp.png') no-repeat 50% 50% / cover;
+  background-attachment: fixed;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Playfair Display';
+  color: white;
+  height: 100%;
+}
+.side{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+.bottom{
+  margin-top: auto;
+}
+.company_name{
+  font-family: 'Montserrat', serif;
+  font-size: 40px;
+  color: rgba(white, .8) !important;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  font-variant: all-small-caps;
+}
+
+.slogan{
+  font-weight: 400;
+  font-size: 64px;
+  font-variant: all-small-caps;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.divider{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 820px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  opacity: 0.7;
+}
+
+.divider::before {
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(214, 170, 115, 0.65)
+  );
+}
+
+.divider::after {
+  background: linear-gradient(
+    to left,
+    transparent,
+    rgba(214, 170, 115, 0.65)
+  );
+}
+
+.divider span {
+  width: 10px;
+  height: 10px;
+  border: 2px solid rgba(190, 145, 105, 0.75);
+  transform: rotate(45deg);
+}
+
+.about{
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 30px;
+  font-family: 'Montserrat', serif;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
+
+.site_state{
+  font-weight: 400;
+  font-size: 36px;
+  text-align: center;
+  font-variant: all-small-caps;
+  color: rgba(190, 145, 105, 1);
+  text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+.socials{
+  cursor: pointer;
+  color: rgba(190, 145, 105, 1);
+}
+.social_icon{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-family: 'Montserrat', serif;
+  color: inherit;
+}
+.tg_icon{
+  display: flex;
+  margin-bottom: -5px;
+}
+
+.site_tags{
+  padding-bottom: 32px;
+}
+
+.tags{
+  list-style-type: none;
+  color: rgba(190, 145, 105, 1);
+  font-family: 'Montserrat', serif;
+  display: flex;
+  align-items: center;
+  font-variant: all-small-caps;
+  font-size: 20px;
+  flex-wrap: wrap;
+}
+.tag{
+  padding: 0 40px;
+  border-right: 1px solid rgba(190, 145, 105, 0.75);
+  white-space: nowrap;
+}
+.tag:last-child{
+  border-right: none;
+}
